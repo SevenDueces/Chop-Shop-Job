@@ -157,4 +157,3 @@ To uninstall, close GTA VI and turn off or move **Chop Shop - Job (Official Rele
 Special thanks to **VIModLoader (flashierpeak), VISE (letilav0), Kerosene (ACDevkit), ViceHook (0x000NULL), Homestead (seven) and Palmshift (Piixell)** and their contributors. Read **CREDITS.md** for the full homage and file-level source/reference list, and the distinctions between required runtime, technical references and test-only research. No upstream mod source bundles or binaries are included.
 
 This is an independent community mod; it is not affiliated with Rockstar Games or the loader/runtime authors. The WAV is the original user-supplied sound; confirm redistribution rights before posting this archive publicly.
-
