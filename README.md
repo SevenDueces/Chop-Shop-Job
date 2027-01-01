@@ -2,7 +2,7 @@
 
 **Stable v1.0.3 · Standard Edition · PS5 · Single-player**
 
-**Versions V1 to V1.02 have been tester versions first so don't worry. Follow instructions given.**
+**Versions V1 to V1.02 have been tester versions, so don't worry. Follow instructions given.**
 
 A garage-based Chop Shop side job with an exterior mechanic hand-off, dynamic vehicle payouts, damage deductions, distance bonuses, cash/BuckMe payments, a job-start sound, and a native Triangle interaction.
 
