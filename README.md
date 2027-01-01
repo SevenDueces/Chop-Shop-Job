@@ -1,4 +1,4 @@
-# Chop Shop - Job (Official Release) — v1.0.3
+# Chop Shop - Job (Official Release) 
 
 **Stable v1.0.3 · Standard Edition · PS5 · Single-player**
 
