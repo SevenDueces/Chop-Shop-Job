@@ -2,11 +2,13 @@
 
 **Stable v1.0.3 · Standard Edition · PS5 · Single-player**
 
+**versions V1 to V1.02 have been tester versions first so don't worry. Follow instructions given.**
+
 A garage-based Chop Shop side job with an exterior mechanic hand-off, dynamic vehicle payouts, damage deductions, distance bonuses, cash/BuckMe payments, a job-start sound, and a native Triangle interaction.
 
 > **Compatibility — vanilla in-game Real Estate app only**
 >
-> This release only supports the listed standalone garages purchased through the vanilla GTA VI in-game Real Estate app. Garages acquired through Homestead or other third-party property mods are not currently supported. Support for additional Homestead garages is planned for a future update. Houses and unowned garages are not eligible.
+> This release only supports the listed standalone 8 garages purchased through the vanilla GTA VI in-game Real Estate app. Garages acquired through Homestead or other third-party property mods are not currently supported. Support for additional secret/given and Homestead garages is planned for a future update. Houses and unowned garages are not eligible.
 
 **Tested with the vanilla GTA VI in-game Real Estate app.** The original V1.8.2 Beta gameplay was confirmed on the developer's PS5 using garages purchased through the game's real estate system. The developer subsequently confirmed the v1.0.3 dialogue update works flawlessly in-game. This Official Release packages that same confirmed gameplay, with only release branding and the loading-title layout adjusted. No manually maintained ownership list or external property purchase system is required by the script. The mod still requires VIModLoader and VISE; “vanilla Real Estate app” describes the base-game property integration, not an unmodded game session.
 
